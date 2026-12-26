@@ -1,8 +1,8 @@
-# 宁夏枸杞病害检测 YOLO11 实验
+# 枸杞病害目标检测实验基准（YOLO11）
 
-基于 Ultralytics YOLO11 的宁夏枸杞叶片/果实病害目标检测课程实验（极简调用脚本 `train.py` 33 行 + `predict.py` 18 行，保留 10 epoch 训练曲线与指标）。
+基于 Ultralytics YOLO11 的枸杞叶片/果实病害目标检测基准实验（极简调用脚本 `train.py` 33 行 + `predict.py` 18 行，保留 10 epoch 训练曲线与指标）。
 
-> **English Overview**: Course experiment using Ultralytics YOLO11 for Ningxia Goji berry disease detection (compact training/prediction scripts with 10-epoch logs and curves). Raw images and `.pt` weights are excluded.
+> **English Overview**: YOLO11 object detection benchmark for goji berry disease recognition (compact training/prediction scripts with 10-epoch logs and curves). Raw images and `.pt` weights are excluded.
 
 ## 实测训练结果（10 epochs，`Goji_Project/exp_result4/results.csv` 第 10 轮）
 
